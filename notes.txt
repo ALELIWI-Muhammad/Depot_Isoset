@@ -1,0 +1,5 @@
+Exercice 2 : Suivi des modifications
+1. Crée un fichier notes.txt et écris quelques lignes dedans.
+2. Vérifie l’état du dépôt avec git status.
+3. Ajoute ce fichier à l’index et effectue un commit.
+4. Modifie le fichier et consulte les différences avec git diff.
