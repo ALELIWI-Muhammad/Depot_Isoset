@@ -1,0 +1,3 @@
+[submodule "libs/submodule_helloworld"]
+	path = libs/submodule_helloworld
+	url = https://github.com/leachim6/hello-world.git
