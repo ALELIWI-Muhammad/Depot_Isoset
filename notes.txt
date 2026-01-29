@@ -1,0 +1,5 @@
+Exercice 5 : Connexion à un dépôt distant
+1. Crée un dépôt distant vide sur GitHub (ou autre plateforme).
+2. Lien ton dépôt local avec git remote add origin.
+3. Envoie tes commits locaux avec git push.
+4. Clone un autre dépôt public dans un nouveau dossier.
