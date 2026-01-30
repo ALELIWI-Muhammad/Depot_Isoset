@@ -12,10 +12,10 @@ for v in "$@"; do
 done
 
 # BUG volontaire : division par zéro
-mean=$((sum / 0))
+#mean=$((sum / 0))
 
 # Version correcte :
-#mean=$((sum / count))
+mean=$((sum / count))
 
 echo "$mean"
 
